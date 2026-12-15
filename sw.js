@@ -1,6 +1,6 @@
 /* Skyline Dash service worker: offline-first app shell.
    Bump VERSION on each deploy that changes cached files. */
-const VERSION = 'skyline-dash-v1';
+const VERSION = 'skyline-dash-v2';
 const SHELL = [
   '/', '/index.html', '/manifest.webmanifest',
   '/icons/icon.svg', '/icons/icon-192.png', '/icons/icon-512.png',
